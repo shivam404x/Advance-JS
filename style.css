@@ -1,0 +1,168 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:linear-gradient(135deg,#08f4a9,#208cf8);
+padding:20px;
+}
+
+/* HEADER */
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+margin-bottom:20px;
+}
+
+.header h1{
+margin-left:550px;
+}
+
+/* MAIN */
+.main{
+display:flex;
+gap:20px;
+}
+
+/* FORM */
+.form-box{
+width:30%;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea{
+width:100%;
+padding:8px;
+margin:8px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.form-box button{
+width:100%;
+padding:10px;
+background:#43cea2;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.form-box button:hover{
+background:#185a9d;
+}
+
+/* EVENTS SECTION */
+.event-section{
+width:70%;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+#oneforall{
+    color: #4a6cf7;
+}
+
+.top-buttons{
+display:flex;
+justify-content:space-between;
+margin-bottom:15px;
+gap: 15px;
+
+}
+
+.top-buttons button{
+width:100%;
+padding:10px;
+background:#07e7a0;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.events{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+/* CARD */
+.card{
+background:#d1e2f6;
+padding:15px;
+border-radius:12px;
+width:250px;
+position:relative;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+animation:fadeIn 0.4s ease;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.delete{
+position:absolute;
+top:8px;
+right:8px;
+background:red;
+color:white;
+border:none;
+border-radius:50%;
+width:20px;
+height:20px;
+cursor:pointer;
+font-size:12px;
+}
+
+.category{
+display:inline-block;
+background:#185a9d;
+color:white;
+padding:4px 10px;
+border-radius:15px;
+font-size:12px;
+margin-top:5px;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:scale(0.9);}
+to{opacity:1; transform:scale(1);}
+}
+
+/* DOM DEMO */
+.dom-box{
+margin-top:20px;
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+#emptyText{
+    color: #D3D3D3;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.card p{
+    padding: 5px;
+}

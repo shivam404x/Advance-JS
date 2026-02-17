@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Smart Event Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header">
+<h1>🎯 Smart Event Dashboard</h1>
+</div>
+<div class="main">
+<div class="form-box">
+<h3 id="oneforall">Add New Event</h3>
+<br>
+<label>Event Title:</label>
+<input type="text" id="title" placeholder="Event Title">
+<br>
+<label>Event Date:</label>
+<input type="date" id="date">
+<br>
+<label>Category:</label>
+<select id="category">
+<option>Conference</option>
+<option>Workshop</option>
+<option>Seminar</option>
+<option>Meetup</option>
+</select>
+<br>
+<label>Description:</label>
+<textarea rows="15"   id="desc" placeholder="Description"></textarea>
+<button onclick="addEvent()">Add Event</button>
+</div>
+
+<div class="event-section">
+<h3 id="oneforall">My Events</h3>
+<br>
+
+<div class="top-buttons">
+<button onclick="clearAll()">Clear All Events</button>
+<button onclick="addSample()">Add Sample Events</button>
+</div>
+
+<div class="events" id="events">
+<p id="emptyText">No events yet. Add your first event!</p>
+</div>
+
+</div>
+</div>
+
+<div class="dom-box">
+<h3 id="oneforall">DOM Manipulation Demo</h3>
+<br>
+<strong id="keyText">You Pressed:</strong>
+</div>
+<script src="index.js"></script>
+</body>
+</html>
